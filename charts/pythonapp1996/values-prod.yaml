@@ -1,0 +1,5 @@
+replicaCount: 2
+image:
+  repository: mgsantos89/pythonapp1996
+  pullPolicy: IfNotPresent
+  tag: pythonapp1996-dev-latest
